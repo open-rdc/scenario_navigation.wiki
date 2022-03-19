@@ -7,7 +7,7 @@ https://github.com/open-rdc/orne_navigation
 
 ### Execute  
 
-- Simulator ()  
+- Simulator (without vison)  
 1) Launch the simulator  
 `roslaunch orne_bringup orne_alpha_sim.launch`
 
